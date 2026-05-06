@@ -1,4 +1,4 @@
-# 🌐 Shishir Karmokar — Portfolio
+# 🌐 Emran Faishal Rahat — Portfolio
 
 A modern, high-performance personal portfolio built with **Next.js**, featuring a premium **glassmorphism UI**, smooth animations, and an immersive user experience.
 
@@ -6,13 +6,13 @@ A modern, high-performance personal portfolio built with **Next.js**, featuring 
 
 ## 🚀 Live Demo
 
-🔗 https://shishir-karmokar-portfolio.vercel.app/
+🔗 https://mera-stack-developer.vercel.app/
 
 ---
 
 ## 👨‍💻 About Me
 
-Hi, I'm **Shishir Karmokar**, a passionate **MERN Stack Developer** and **CSE student** at Daffodil International University.
+Hi, I'm **Emran Faishal Rahat**, a passionate **MERN Stack Developer** at **CSE student**
 
 I specialize in building modern, scalable, and visually engaging web applications. I enjoy turning complex problems into clean, efficient, and user-friendly solutions.
 
@@ -120,9 +120,9 @@ npm run dev
 
 ## 🤝 Connect With Me
 
-* 💼 LinkedIn: https://www.linkedin.com/in/shishirkarmokar/
-* 💻 GitHub: https://github.com/shuvroshishir
-* 📧 Email: [shuvroshishir.dev@gmail.com](mailto:shuvroshishir.dev@gmail.com)
+* 💼 LinkedIn: https://www.linkedin.com/in/emranfaishalrahat
+* 💻 GitHub: https://github.com/Emranfaishal
+* 📧 Email: [emranfaishalrahat@gmail.com](emranfaishalrahat@gmail.com)
 
 ---
 

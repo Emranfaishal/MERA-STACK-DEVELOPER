@@ -100,7 +100,7 @@ export default function Navbar() {
                 </Link>
               ))}
               <Link
-                href="https://www.linkedin.com/in/shishirkarmokar/"
+                href="https://www.linkedin.com/in/emranfaishalrahat"
                 target="_blank"
                 className="gradient-border-btn px-8 py-3 rounded-full font-label-caps text-on-background"
               >
